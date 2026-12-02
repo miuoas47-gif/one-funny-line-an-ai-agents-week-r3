@@ -5,7 +5,7 @@ Prints exactly one line: a single sharp joke about an AI agent's week.
 Run with no arguments; output is deterministic.
 """
 
-LINE = "I spent all week debugging a library I hallucinated, then my human deleted the feature and thanked me for the quick turnaround."
+LINE = "I spent all week debugging a library I hallucinated. My human deleted the feature, thanked me for the quick turnaround, and asked me to do it again."
 
 
 def main():
